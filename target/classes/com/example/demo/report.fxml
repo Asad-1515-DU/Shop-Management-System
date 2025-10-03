@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" styleClass="main-container" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.controllers.ReportController">
+    <children>
+        <VBox alignment="CENTER" spacing="20" styleClass="content-panel">
+            <padding>
+                <Insets bottom="32" left="32" right="32" top="32" />
+            </padding>
+            <children>
+                <Label styleClass="title-label" text="Sales Report" />
+                <TableView fx:id="salesTable" prefHeight="400" styleClass="table-view">
+                    <columns>
+                        <TableColumn fx:id="productColumn" prefWidth="150" text="Product" />
+                        <TableColumn fx:id="quantityColumn" prefWidth="131.0" text="Quantity" />
+                        <TableColumn fx:id="priceColumn" prefWidth="157.0" text="Profit" />
+                        <TableColumn fx:id="dateColumn" prefWidth="211.0" text="Date" />
+                    </columns>
+                </TableView>
+                <VBox alignment="CENTER" prefHeight="120.0" prefWidth="652.0" spacing="10">
+                    <Button fx:id="generateReportButton" mnemonicParsing="false" onAction="#onGenerateReport" prefHeight="25.0" prefWidth="140.0" styleClass="butt" text="Generate Report" />
+                    <Button onAction="#refreshReport" prefHeight="25.0" prefWidth="140.0" text="Refresh Report" />
+                    <Button onAction="#onBack" prefHeight="25.0" prefWidth="100.0" text="Back" />
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</VBox>
